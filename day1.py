@@ -1,6 +1,13 @@
 #ARITHMETIC OPERATORS
 
 
+
+# #division
+# r = 6
+# s = 7
+# t = r / s
+# print("Division:", t)
+
 # #Multiplication
 # a = 8
 # b = 8
